@@ -9,7 +9,7 @@
 
 - 📝 I regularly write articles on [https://samirrana-18696.medium.com/](https://samirrana-18696.medium.com/)
 
-- 💬 Ask me about **iOS, Swift,SwiftUI, React Native, Machine Learning**
+- 💬 Ask me about **iOS, Swift,SwiftUI, React Native, Machine Learning, Flutter, AI**
 
 - 📫 How to reach me **samirrana620@gmail.com**
 
